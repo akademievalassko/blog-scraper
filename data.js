@@ -7,6 +7,13 @@ renderArticles([
     "image": "https://f1aa68c021.clvaw-cdnwnd.com/59f4afd9597b7b1f23b143985a8ce531/200005135-2d6a02d6a2/IMG_20261108_110548.jpeg?ph=f1aa68c021"
   },
   {
+    "title": "1. kolo Národní pohár Karate Goju Ryu ve Valašských Kloboukách",
+    "link": "/l/1-kolo-narodni-pohar-karate-goju-ryu-ve-valasskych-kloboukach/",
+    "date": "07.11.2026",
+    "perex": "Již historicky podruhé sportovní spolek Akademie Valašsko pořádal v našem městě soutěž národní úrovně, tentokrát 1. kolo Národního poháru v karate Goju Ryu. Do soutěže se zapojilo 170 závodníků z celkem 18 sportovních oddílů Českého svazu Karate. Sportovní halu Gymnázia VK postupně zaplnilo v sobotu 7. 11. 2026 na 500 lidí včetně účastníků a jejich...",
+    "image": "https://f1aa68c021.clvaw-cdnwnd.com/59f4afd9597b7b1f23b143985a8ce531/200005441-d6300d6303/IMG_20261107_110923-1.jpeg?ph=f1aa68c021"
+  },
+  {
     "title": "Letní karate tábor a zkoušky",
     "link": "/l/letni-karate-tabor-a-zkousky/",
     "date": "21.08.2026",
@@ -68,12 +75,5 @@ renderArticles([
     "date": "07.03.2026",
     "perex": "Naše účast na soustředění Jihomoravského svazu karate 7. 3. 2026 v Hustopečích byla motivovaná hlavním cílem, zažít atmosféru kvalitní akce a mít možnost zatrénovat si pod vedením Jaromíra Musila, 7. Dan trenéra 1. třídy (licence A) Kata Goju Ryu a Shito Ryu. Odnesli jsem si především několik cenných podnětů pro zapracování do našich pravidelných...",
     "image": "https://f1aa68c021.clvaw-cdnwnd.com/59f4afd9597b7b1f23b143985a8ce531/200005023-8404684048/IMG-20260309-WA0010.jpeg?ph=f1aa68c021"
-  },
-  {
-    "title": "Hostování v Kroměříži a domácí soustředění Kata - Taikyoku a GSD1, Seizan a Sanseru",
-    "link": "/l/soustredeni-karatistu-kata-taikyoku-seizan-a-sanseru/",
-    "date": "28.02.2026",
-    "perex": "Soustředění předcházelo hostování 24. 2. v Kroměříži, kde se našemu nadějnému želízku v ohni, závodník Jan Coufal, a jeho kouči a trenérovi, Miroslav Coufal, věnovala mnohonásobná mistryně ČR a medailistka z mezinárodních soutěží Ivana Laštůvková.",
-    "image": "https://f1aa68c021.clvaw-cdnwnd.com/59f4afd9597b7b1f23b143985a8ce531/200005021-9ee519ee54/IMG_20260315_075204.jpeg?ph=f1aa68c021"
   }
 ]);
